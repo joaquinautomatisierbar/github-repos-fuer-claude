@@ -2,7 +2,7 @@
 
 Aus dem Video «1'155 GitHub-Repos für Claude geprüft: Diese 6 sind die besten» von Automatisierbar.
 
-Mein Mac mini hat eine Nacht lang die grössten Claude-Repos auf GitHub geprüft: 1'155 Kandidaten → 774 aktiv gepflegt → 491 mit über 1'000 Sternen → 182 nützlich fürs Geschäft → 6. Hier sind sie, mit Installation und einem Prompt zum Nachmachen.
+Ich habe die grössten Claude-Repos auf GitHub geprüft: 1'155 Kandidaten → 774 aktiv gepflegt → 491 mit über 1'000 Sternen → 182 nützlich fürs Geschäft → 6. Hier sind sie, mit Installation und einem Prompt zum Nachmachen.
 
 > **Wichtig:** Installier nicht alle auf einmal. Wenn etwas kaputt geht, weisst du nicht, welches Repo schuld ist. Nimm das eine, das dein grösstes Problem löst.
 
